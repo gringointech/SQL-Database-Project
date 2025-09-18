@@ -1,0 +1,2 @@
+CREATE INDEX idx_destino_itinerarios ON Itinerarios (Destino);  -- Índice sobre 'Destino' en la tabla 'Itinerarios' para mejorar la búsqueda
+CREATE INDEX idx_ano_fabricacion ON Cruceros (Año_Fabricacion);  -- Índice sobre 'Año_Fabricacion' en la tabla 'Cruceros' para mejorar las consultas por año
